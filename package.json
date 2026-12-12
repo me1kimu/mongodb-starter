@@ -18,7 +18,10 @@
     "fast-xml-parser": "^5.7.0",
     "uuid": "^14.0.0",
     "glob": "^11.0.0",
-    "yaml": "^2.2.2"
+    "yaml": "^2.2.2",
+    "@auth/mongodb-adapter": {
+      "mongodb": "$mongodb"
+    }
   },
   "scripts": {
     "dev": "next dev",
@@ -28,16 +31,16 @@
     "setup": "NODE_OPTIONS='--experimental-json-modules' node ./scripts/setup.mjs"
   },
   "dependencies": {
+    "@auth/mongodb-adapter": "^3.11.3",
     "@headlessui/react": "^1.6.4",
     "@heroicons/react": "^1.0.6",
-    "@next-auth/mongodb-adapter": "^1.0.3",
     "@tailwindcss/forms": "^0.5.2",
     "@tailwindcss/typography": "^0.5.2",
     "@types/node": "^20.0.0",
     "@types/react": "^18.2.0",
     "dotenv": "^16.0.1",
     "js-cookie": "^3.0.7",
-    "mongodb": "^4.17.0",
+    "mongodb": "^7.9.0",
     "next": "16.4.6",
     "next-auth": "^4.24.15",
     "next-mdx-remote": "^6.0.0",
